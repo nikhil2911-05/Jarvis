@@ -1,0 +1,6 @@
+{
+  "name": "Jarvis",
+  "description": "Iron Man's AI voice assistant with smart home integration and Gemini NLP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
